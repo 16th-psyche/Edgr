@@ -1,0 +1,31 @@
+# =============================================================================
+# Edgr — .gitignore
+# =============================================================================
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# macOS build output
+build/
+
+# Xcode (if opened in Xcode)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# Intermediate icon assets (keep the final .icns)
+Sources/Edgr/Assets/AppIcon.iconset/
+Sources/Edgr/Assets/icon_source.png
