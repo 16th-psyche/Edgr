@@ -26,6 +26,11 @@ DerivedData/
 .vscode/
 .idea/
 
+# AI/assistant context (local only, not published)
+claude.md
+memory.md
+rules.md
+
 # Intermediate icon assets (keep the final .icns)
 Sources/Edgr/Assets/AppIcon.iconset/
 Sources/Edgr/Assets/icon_source.png
